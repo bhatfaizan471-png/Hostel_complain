@@ -3,6 +3,12 @@
 .env.*
 !.env.example
 
+# Local SQLite database & Python cache
+auth.db
+auth.db-*
+__pycache__/
+*.py[cod]
+
 # OS / Editor files
 .DS_Store
 Thumbs.db
